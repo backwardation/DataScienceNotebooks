@@ -1,0 +1,6 @@
+cache/
+*.csv.gz
+break_retest_trades.csv
+es_roll_log.csv
+__pycache__/
+.pytest_cache/
