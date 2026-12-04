@@ -3,6 +3,8 @@
 Goal: answer one go/no-go question — does Printify expose per-variant
 `is_available`, and does it change when a provider runs out of stock?
 
+See [PROCESS.md](PROCESS.md) for the gated launch process.
+
 ## 1. The critical test (live token, no install)
 ```bash
 export PRINTIFY_TOKEN=...        # https://printify.com/app/account/api
